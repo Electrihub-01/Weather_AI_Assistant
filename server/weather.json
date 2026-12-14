@@ -1,0 +1,16 @@
+
+{
+  "mcpServers": {
+    "weather": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        ".",
+        "mcp",
+        "run",
+        "server/weather.py"
+      ]
+    }
+  }
+}
